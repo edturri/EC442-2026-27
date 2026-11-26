@@ -40,4 +40,14 @@ Instructors: Matthias Doepke, Ethan Ilzetzki, Jane Olmstead-Rumsey, Dmitry Mukhi
 </ul>
 </td>
 </tr>
+<tr>
+<td><a href="EC442_26_27_problem_set_8_notebook.ipynb">Problem Set 8</a></td>
+<td>
+<ul>
+<li>Constructing household net worth from the 2022 Survey of Consumer Finances</li>
+<li>Wealth shares, the Lorenz curve and the Pareto tail of the wealth distribution</li>
+<li>Entrepreneurs and their businesses across the wealth distribution</li>
+</ul>
+</td>
+</tr>
 </table>
