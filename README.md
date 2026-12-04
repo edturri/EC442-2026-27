@@ -50,4 +50,15 @@ Instructors: Matthias Doepke, Ethan Ilzetzki, Jane Olmstead-Rumsey, Dmitry Mukhi
 </ul>
 </td>
 </tr>
+<tr>
+<td><a href="EC442_26_27_problem_set_9_notebook.ipynb">Problem Set 9</a></td>
+<td>
+<ul>
+<li>The consumption-saving problem with IID income risk solved with the endogenous grid method (class code <code>egp_IID.py</code>)</li>
+<li>Calibrating the discount factor, policy functions and the stationary wealth distribution</li>
+<li>Wealth shares, Lorenz curve and Pareto tail in the model and in the 2022 Survey of Consumer Finances</li>
+<li>The tails of earnings and wealth, and a fix for the top: patient and impatient households (Krusell and Smith, 1998)</li>
+</ul>
+</td>
+</tr>
 </table>
